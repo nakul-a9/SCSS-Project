@@ -1,0 +1,59 @@
+/* --- CSS Boilerplate --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    section{
+        height: 100%;
+        flex-grow: 1;
+        background-color: red;
+        // overflow: hidden;
+        box-shadow: 5px 5px 5px white;
+        border-radius: 10px;
+        transition: all ease 1s;
+        cursor: pointer;
+    }
+    section:nth-child(1){
+        background-image: url(https://images.unsplash.com/photo-1534809027769-b00d750a6bac?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(2){
+        background-image: url(https://images.unsplash.com/photo-1531259683007-016a7b628fc3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(3){
+        background-image: url(https://images.unsplash.com/photo-1559535332-db9971090158?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(4){
+        background-image: url(https://images.unsplash.com/photo-1572883023704-baadd8d6a976?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+        background-size: cover;
+    }
+    section:nth-child(5){
+        background-image: url(https://images.unsplash.com/photo-1760954186029-f47d47e367e6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-position: center;
+        background-size: cover;
+    }
+    section:hover{
+        flex-grow: 3;
+    }
+
+}
